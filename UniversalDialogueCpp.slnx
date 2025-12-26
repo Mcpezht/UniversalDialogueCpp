@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="UniversalDialogueCpp/UniversalDialogueCpp.vcxproj" Id="f1d589bd-1357-485c-ab88-55067561730a" />
+</Solution>
